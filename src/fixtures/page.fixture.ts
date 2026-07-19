@@ -1,7 +1,7 @@
 import {test as base} from '@playwright/test';
 import {LoginPage} from '../pages/LoginPage';
 import {DashbordPage} from '../pages/DashboardPage';
-import {Pimpage} from '../pages/pimPage';
+import {Pimpage} from '../pages/PimPage';
 import {AddEmployee} from '../pages/AddEmployee';
  type Pages ={
     loginPage : LoginPage;

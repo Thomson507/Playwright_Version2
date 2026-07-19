@@ -1,4 +1,4 @@
-import {Page, Locator} from '@playwright/test';
+import {Page, Locator,expect} from '@playwright/test';
 
 export class BasePage {
     readonly page :Page;
@@ -17,7 +17,9 @@ export class BasePage {
         await locator.fill(value);   
     }
     async click(locator : Locator) : Promise<void>{
-        await this.waitForElement(locator);
+        await locator.waitFor({state : 'visible'});
+        await locator.scrollIntoViewIfNeeded();
+        await expect(locator).toBeEnabled();
         await locator.click();
     }
     async getText(locator : Locator) : Promise<string>{
