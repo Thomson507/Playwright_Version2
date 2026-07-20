@@ -19,5 +19,8 @@
     "@playwright/test": "^1.61.1",
     "@types/node": "^26.1.0",
     "csv-parse": "^7.0.1"
+  },
+  "dependencies": {
+    "@playwright/cli": "^0.1.17"
   }
 }
