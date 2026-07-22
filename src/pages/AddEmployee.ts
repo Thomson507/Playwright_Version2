@@ -15,7 +15,7 @@ export class AddEmployee extends BasePage{
         this.SaveButton = page.getByRole('button',{name : ' Save '});
     }
     async AddEmployeeDetails(firstname : string,lastname : string) : Promise<void> {
-        await this.page.waitForLoadState('networkidle');
+      
         await this.waitForElement(this.addButton);
         await this.click(this.addButton);
         await this.waitForElement(this.firstName);
