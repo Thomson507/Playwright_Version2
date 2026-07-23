@@ -1,7 +1,7 @@
 import {Page,Locator} from '@playwright/test';
 import {BasePage} from './BasePage';
 
-export class Pimpage extends BasePage{
+export class PimPage extends BasePage{
     readonly Pimmenu : Locator;
     readonly employeeName : Locator;
     readonly employeeNameDropdown : Locator;
