@@ -1,12 +1,12 @@
 import {test as base} from '@playwright/test';
 import {LoginPage} from '../pages/LoginPage';
-import {DashbordPage} from '../pages/DashboardPage';
-import {Pimpage} from '../pages/PimPage';
+import {DashboardPage} from '../pages/DashboardPage';
+import {PimPage} from '../pages/PimPage';
 import {AddEmployee} from '../pages/AddEmployee';
  type Pages ={
     loginPage : LoginPage;
-    dashboardPage : DashbordPage;
-    pimPage : Pimpage;
+    dashboardPage : DashboardPage;
+    pimPage : PimPage;
     addEmployee : AddEmployee;
  };
 
@@ -15,10 +15,10 @@ import {AddEmployee} from '../pages/AddEmployee';
         await use(new LoginPage(page));
     },
     dashboardPage : async ({page},use)=>{
-        await use(new DashbordPage(page));
+        await use(new DashboardPage(page));
     },
     pimPage : async ({page},use)=>{
-        await use(new Pimpage(page));
+        await use(new PimPage(page));
     },
     addEmployee : async ({page},use)=>{
         await use(new AddEmployee(page));

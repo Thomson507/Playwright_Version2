@@ -1,24 +1,15 @@
 import {Page,Locator} from '@playwright/test';
 import {BasePage} from './BasePage';
 
-export class Pimpage extends BasePage{
+export class PimPage extends BasePage{
     readonly Pimmenu : Locator;
     readonly employeeName : Locator;
     readonly employeeNameDropdown : Locator;
     readonly employeeId : Locator;
     readonly employeeStatus : Locator;
     readonly employeeStatusDropdown : Locator;
-    /*readonly include : Locator;
-    readonly includeDropdown : Locator;
-    readonly supervisorName : Locator;
-    readonly subUnit : Locator;
-    readonly subUnitDropdown : Locator;
-    readonly jobTitle : Locator;
-    readonly jobTitleDropdown : Locator;*/
     readonly searchButton : Locator;
-    //readonly resetButton : Locator;
-  
-
+    
     constructor(page : Page){
         super(page);
         this.Pimmenu = page.getByRole('link',{name :'PIM'});

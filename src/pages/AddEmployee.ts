@@ -24,6 +24,5 @@ export class AddEmployee extends BasePage{
         await this.fill(this.lastName,lastname);
         await this.waitForElement(this.SaveButton);
         await this.click(this.SaveButton);
-        await this.page.waitForLoadState('networkidle');
     }
 }

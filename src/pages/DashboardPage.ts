@@ -1,7 +1,7 @@
 import {Page,Locator} from '@playwright/test';
 import {BasePage} from './BasePage';
 
-export class DashbordPage extends BasePage{
+export class DashboardPage extends BasePage{
     readonly DashBoardheader : Locator;
     constructor(page :Page){
         super(page);
