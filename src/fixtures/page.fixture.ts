@@ -3,6 +3,15 @@ import {LoginPage} from '../pages/LoginPage';
 import {DashboardPage} from '../pages/DashboardPage';
 import {PimPage} from '../pages/PimPage';
 import {AddEmployee} from '../pages/AddEmployee';
+
+ 
+/**
+ * page.fixture.ts — injects every Page Object into tests as a fixture,
+ * so specs never do `new LoginPage(page)` manually. Add a new page
+ * class here once, and every test gets access to it via destructuring
+ * (e.g. `async ({ loginPage }) => {...}`).
+ */
+
  type Pages ={
     loginPage : LoginPage;
     dashboardPage : DashboardPage;
