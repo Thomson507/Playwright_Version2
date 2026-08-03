@@ -6,11 +6,11 @@
   "scripts": {
      "test": "playwright test",
     "test:ui" : "playwright test --ui",
-    "report" : "playwright show-report",
+    "report" : "playwright show-report"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Thomson507/Playwright_Version2.git",
+    "url": "git+https://github.com/Thomson507/Playwright_Version2.git"
   },
   "keywords": [],
   "author": "",
